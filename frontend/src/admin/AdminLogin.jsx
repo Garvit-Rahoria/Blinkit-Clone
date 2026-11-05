@@ -84,7 +84,7 @@ export default function AdminLogin() {
               <input
                 required
                 type="email"
-                placeholder="admin@blinkit.com"
+                placeholder="Enter your email address"
                 value={form.email}
                 onChange={(e) => setForm({ ...form, email: e.target.value })}
                 className="w-full bg-transparent px-3 py-2.5 text-sm text-white placeholder-slate-500 outline-none"
@@ -101,7 +101,7 @@ export default function AdminLogin() {
               <input
                 required
                 type="password"
-                placeholder="••••••••••••"
+                placeholder="Enter your password"
                 value={form.password}
                 onChange={(e) => setForm({ ...form, password: e.target.value })}
                 className="w-full bg-transparent px-3 py-2.5 text-sm text-white placeholder-slate-500 outline-none"
