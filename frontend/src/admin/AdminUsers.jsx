@@ -152,6 +152,7 @@ export default function AdminUsers({
                   const { userOrders, totalSpend } = getUserMetrics(user);
                   const isAdmin = user.role === "admin";
                   const isPrimaryAdmin =
+                    user.email?.toLowerCase() === "admin@blinkit.com" ||
                     user.email?.toLowerCase() === "garvitrahoria2004@gmail.com" ||
                     user.name === "Blinkit Admin";
                   const isBlocked = user.isBlocked === true;

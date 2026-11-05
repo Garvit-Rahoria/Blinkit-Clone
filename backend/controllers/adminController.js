@@ -154,7 +154,7 @@ export async function updateUserRole(req, res, next) {
     }
 
     // Safety Safeguard: Never demote the primary super-admin or yourself accidentally
-    const primaryAdminEmail = (process.env.ADMIN_EMAIL || "garvitrahoria2004@gmail.com").toLowerCase();
+    const primaryAdminEmail = (process.env.ADMIN_EMAIL || "admin@blinkit.com").toLowerCase();
     if (targetUser.email?.toLowerCase() === primaryAdminEmail && role !== "admin") {
       return res.status(400).json({
         message: "Primary administrator account is protected and cannot be changed to Customer.",

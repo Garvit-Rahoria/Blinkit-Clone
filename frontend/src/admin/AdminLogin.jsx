@@ -12,13 +12,6 @@ export default function AdminLogin() {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
-  function fillDemoAdmin() {
-    setForm({
-      email: "garvitrahoria2004@gmail.com",
-      password: "BlinkitAdmin@2026",
-    });
-  }
-
   async function handleSubmit(e) {
     e.preventDefault();
     setError("");
@@ -124,18 +117,6 @@ export default function AdminLogin() {
             {loading ? "Authenticating..." : "Sign In to Admin Portal"}
           </button>
         </form>
-
-        {/* Quick Fill Demo Helper */}
-        <div className="mt-6 pt-5 border-t border-slate-700/60 text-center">
-          <p className="text-xs text-slate-400 mb-2">Want to test with default admin credentials?</p>
-          <button
-            type="button"
-            onClick={fillDemoAdmin}
-            className="text-xs font-semibold text-green-400 hover:text-green-300 hover:underline cursor-pointer"
-          >
-            ⚡ Auto-Fill Admin Credentials
-          </button>
-        </div>
       </div>
     </div>
   );
